@@ -22,6 +22,7 @@ Before using Ironbrew3, ensure the following dependencies are installed:
 | [.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) | 9.0.23 |
 | [Luau Binaries](https://github.com/luau-lang/luau/releases?page=7#release-0.685) | 0.685 |
 | [Loretta ](https://github.com/LorettaDevs/Loretta) | Latest (0.2.14-nightly.5+) |
+
 **Note:** Luau binaries must be accessible through your system's `PATH` environment variable.
 Loretta can be installed from a normal IDE using NuGet, if it is not auto installed.
 
