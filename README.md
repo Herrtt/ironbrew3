@@ -59,5 +59,6 @@ Run the compiled executable directly from your command prompt:
 See the [LICENSE](LICENSE) file for licensing terms and conditions.
 
 ----------
+[Discord Invite](https://discord.gg/wnB3Pmmxd7)
 
 **Made by the Ironbrew3 Development Team**
